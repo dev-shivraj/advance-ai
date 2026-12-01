@@ -1,0 +1,25 @@
+# Jupyter Environment
+jupyterlab
+notebook
+ipykernel
+
+# Numerical Computing
+numpy
+scipy
+
+# Data Manipulation
+pandas
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+
+# Statistical Analysis
+statsmodels
+
+# Excel Support
+openpyxl
